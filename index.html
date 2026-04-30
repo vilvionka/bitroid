@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/normalize.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="./css/main.css">
+  <title>Bitroid</title>
+</head>
+
+<body>
+  <div class="wrapper">
+    <header>
+      <div class="container">
+        <div class="header__flex">
+          <div class="header__flex-item">
+            <a href="./index.html" class="header__logo">
+              <img src="./img/logo.svg" alt="logo">
+            </a>
+            <ul class="header__nav">
+              <li class="header__nav-item">Услуги</li>
+              <li class="header__nav-item">Продукты</li>
+              <li class="header__nav-item">Готовые решения</li>
+              <li class="header__nav-item">Кейсы и проекты</li>
+              <li class="header__nav-item">О нас</li>
+            </ul>
+          </div>
+          <div class="header__flex-item">
+            <a href="tel:+74954142808" class="header__call">+7 (495) 414 28 08</a>
+            <div class="header__search">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M21.7959 20.2041L17.3437 15.75C18.6787 14.0104 19.3019 11.8282 19.087 9.64606C18.8722 7.46389 17.8353 5.44515 16.1867 3.99936C14.5382 2.55356 12.4014 1.78898 10.2098 1.8607C8.01829 1.93243 5.93607 2.83509 4.38558 4.38558C2.83509 5.93607 1.93243 8.01829 1.8607 10.2098C1.78898 12.4014 2.55356 14.5382 3.99936 16.1867C5.44515 17.8353 7.46389 18.8722 9.64606 19.087C11.8282 19.3019 14.0104 18.6787 15.75 17.3437L20.2059 21.8006C20.3106 21.9053 20.4348 21.9883 20.5715 22.0449C20.7083 22.1015 20.8548 22.1307 21.0028 22.1307C21.1508 22.1307 21.2973 22.1015 21.4341 22.0449C21.5708 21.9883 21.695 21.9053 21.7997 21.8006C21.9043 21.696 21.9873 21.5717 22.044 21.435C22.1006 21.2983 22.1298 21.1517 22.1298 21.0037C22.1298 20.8557 22.1006 20.7092 22.044 20.5725C21.9873 20.4357 21.9043 20.3115 21.7997 20.2069L21.7959 20.2041ZM4.12499 10.5C4.12499 9.23914 4.49888 8.0066 5.19938 6.95823C5.89987 5.90987 6.89551 5.09277 8.06039 4.61026C9.22527 4.12775 10.5071 4.00151 11.7437 4.24749C12.9803 4.49347 14.1162 5.10063 15.0078 5.99219C15.8994 6.88375 16.5065 8.01966 16.7525 9.25629C16.9985 10.4929 16.8722 11.7747 16.3897 12.9396C15.9072 14.1045 15.0901 15.1001 14.0418 15.8006C12.9934 16.5011 11.7608 16.875 10.5 16.875C8.80977 16.8733 7.18927 16.201 5.99411 15.0059C4.79894 13.8107 4.12673 12.1902 4.12499 10.5Z"
+                  fill="#1E1E1E" />
+              </svg>
+            </div>
+            <div class="header__btn global__btn">
+              Обсудить проект
+            </div>
+            <div class="header__burger js-header__burger">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M21.375 12C21.375 12.2984 21.2565 12.5845 21.0455 12.7955C20.8345 13.0065 20.5484 13.125 20.25 13.125H3.75C3.45163 13.125 3.16548 13.0065 2.9545 12.7955C2.74353 12.5845 2.625 12.2984 2.625 12C2.625 11.7016 2.74353 11.4155 2.9545 11.2045C3.16548 10.9935 3.45163 10.875 3.75 10.875H20.25C20.5484 10.875 20.8345 10.9935 21.0455 11.2045C21.2565 11.4155 21.375 11.7016 21.375 12ZM3.75 7.125H20.25C20.5484 7.125 20.8345 7.00647 21.0455 6.7955C21.2565 6.58452 21.375 6.29837 21.375 6C21.375 5.70163 21.2565 5.41548 21.0455 5.2045C20.8345 4.99353 20.5484 4.875 20.25 4.875H3.75C3.45163 4.875 3.16548 4.99353 2.9545 5.2045C2.74353 5.41548 2.625 5.70163 2.625 6C2.625 6.29837 2.74353 6.58452 2.9545 6.7955C3.16548 7.00647 3.45163 7.125 3.75 7.125ZM20.25 16.875H3.75C3.45163 16.875 3.16548 16.9935 2.9545 17.2045C2.74353 17.4155 2.625 17.7016 2.625 18C2.625 18.2984 2.74353 18.5845 2.9545 18.7955C3.16548 19.0065 3.45163 19.125 3.75 19.125H20.25C20.5484 19.125 20.8345 19.0065 21.0455 18.7955C21.2565 18.5845 21.375 18.2984 21.375 18C21.375 17.7016 21.2565 17.4155 21.0455 17.2045C20.8345 16.9935 20.5484 16.875 20.25 16.875Z"
+                  fill="#1E1E1E" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <div class="main__bread">
+          <a href="./index.html" class="main__bread-home"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M7.33333 18V11.9136C7.33333 11.3534 7.8109 10.8992 8.4 10.8992H11.6C12.1891 10.8992 12.6667 11.3534 12.6667 11.9136V18M9.38184 2.18771L2.44851 6.87647C2.16713 7.06676 2 7.3748 2 7.70316V16.4784C2 17.3188 2.71634 18 3.6 18H16.4C17.2837 18 18 17.3188 18 16.4784V7.70316C18 7.3748 17.8329 7.06676 17.5515 6.87647L10.6182 2.18771C10.2481 1.93743 9.75193 1.93743 9.38184 2.18771Z"
+                stroke="#34AE6B" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+            <span>Главная</span>
+          </a>
+          <span class="main__bread-line">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.90883 20.8182L17.0912 3.18185" stroke="#666666" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </span>
+          <a href="#" class="main__bread-link">Услуги</a>
+          <span class="main__bread-line">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.90883 20.8182L17.0912 3.18185" stroke="#666666" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </span>
+          <a href="#" class="main__bread-link">Создание сайтов</a>
+          <span class="main__bread-line">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.90883 20.8182L17.0912 3.18185" stroke="#666666" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </span>
+          <p class="main__bread-this">Сайт+SEO</p>
+        </div>
+        <section class="create">
+          <h1>Создание сайта под&nbsp;ключ с&nbsp;SEO-продвижением </h1>
+          <div class="create__subtitle">
+            Разработка сайтов с учётом требований по SEO-продвижению с гарантией топовых позиций в поиске. Создаём
+            веб-проекты, которые максимально быстро занимают верхние позиции в поисковиках. Проводим оптимизацию перед
+            запуском, чтобы вам не приходилось менять контент и мета-теги после старта.
+          </div>
+          <div class="create__btn-box">
+            <div class="js-create__btn global__btn">Заказать</div>
+            <div class="create__btn-cost global__btn-line">
+              <span>Рассчитать стоимость</span>
+              <svg width="25" height="15" viewBox="0 0 25 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M24.7071 8.07112C25.0976 7.6806 25.0976 7.04743 24.7071 6.65691L18.3431 0.292946C17.9526 -0.0975785 17.3195 -0.0975785 16.9289 0.292946C16.5384 0.68347 16.5384 1.31664 16.9289 1.70716L22.5858 7.36401L16.9289 13.0209C16.5384 13.4114 16.5384 14.0446 16.9289 14.4351C17.3195 14.8256 17.9526 14.8256 18.3431 14.4351L24.7071 8.07112ZM0 7.36401V8.36401H24V7.36401V6.36401H0V7.36401Z"
+                  fill="#1E1E1E" />
+              </svg>
+            </div>
+          </div>
+          <div class="create__img">
+            <img src="./img/create_img.png" alt="img">
+          </div>
+        </section>
+        <section class="recommend">
+          <h2>Кому рекомендуем выбрать создание сайтов с&nbsp;SEO&#8209;раскруткой</h2>
+          <div class="recommend__box">
+            <div class="recommend__box-item">
+              <div class="recommend__box-text">
+                <span>Интернет-магазин</span>
+                <p>Создание и продвижение интернет-магазинов. Проектируем структуру фильтров под нечастотные запросы.
+                  Внедрим умный фильтр для SEO-тегов.</p>
+              </div>
+              <div class="recommend__box-img">
+                <img src="./img/recommend1.png" alt="img">
+              </div>
+            </div>
+            <div class="recommend__box-item">
+              <div class="recommend__box-text">
+                <span>Сфера услуг</span>
+                <p>Создание и продвижение продающих сайтов. Делаем специализированные сайты под SEO-запросы.
+                  Прорабатываем
+                  структуру под гео-запросы.</p>
+              </div>
+              <div class="recommend__box-img">
+                <img src="./img/recommend2.png" alt="img">
+              </div>
+            </div>
+            <div class="recommend__box-item">
+              <div class="recommend__box-text">
+                <span>B2B-сайты</span>
+                <p>Разработка и продвижение сайтов компаний, специализирующихся на предоставлении услуг корпоративному
+                  сегменту.</p>
+              </div>
+              <div class="recommend__box-img">
+                <img src="./img/recommend3.png" alt="img">
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="service">
+          <h2>Что входит в&nbsp;услугу по&nbsp;созданию сайта с&nbsp;продвижением в&nbsp;поисковых системах</h2>
+          <div class="global__subtitle">Мы подходим к проекту комплексно: создание и оптимизация сайта идут параллельно,
+            чтобы ваш ресурс сразу после запуска был готов привлекать органический трафик. Все работы разделены на два
+            взаимосвязанных стека.</div>
+          <div class="service__box">
+            <div class="service__box-item">
+              <div class="service__title">Стек 1: Разработка</div>
+              <div class="service__text">
+                Закладываем технический фундамент, от которого зависит скорость, стабильность и дальнейшая
+                масштабируемость ресурса. Оптимизация и разработка сайтов для нас — это не просто код, а продуманная
+                архитектура.
+              </div>
+              <span>Бэкенд:</span>
+              <ul>
+                <li>Проектируем структуру базы данных.</li>
+                <li>Настраиваем серверную часть под высокие нагрузки.</li>
+                <li>Реализуем гибкую систему управления контентом.</li>
+              </ul>
+              <span>Вёрстка:</span>
+              <ul>
+                <li>Верстаем сайт по стандартам HTML5/CSS3 — поисковые роботы легко считывают структуру страницы.</li>
+                <li>Адаптируем интерфейс под все устройства — мобильная версия проходит проверку Google Mobile-Friendly,
+                  что положительно влияет на ранжирование.</li>
+                <li>Оптимизируем фронтенд-код для высокой скорости загрузки.</li>
+              </ul>
+            </div>
+            <div class="service__box-item service__box-item--blue">
+              <div class="service__title">Стек 2: SEO-оптимизация</div>
+              <div class="service__text">
+                Параллельно с разработкой мы проводим SEO-оптимизацию сайта под ключ.
+              </div>
+              <ul>
+                <li>Собираем семантическое ядро, анализируем поисковые запросы вашей тематики, отбираем релевантные
+                  ключевые слова.</li>
+                <li>Группируем запросы по смыслу и распределяем по страницам сайта, чтобы каждая отвечала на конкретный
+                  запрос пользователя.</li>
+                <li>Составляем Robots.txt — закрываем от индексации служебные страницы и открываем важный контент.</li>
+                <li>
+                  Генерируем карту сайта (Sitemap.xml) для ускорения индексации новых страниц и отслеживания структуры
+                  ресурса поисковиками.
+                </li>
+                <li>
+                  Размечаем контент через Schema.org, чтобы повысить кликабельность.
+                </li>
+                <li>
+                  Настраиваем ссылки в соцсетях через Open Graph.
+                </li>
+                <li>
+                  Настраиваем 301-редиректы для сохранения ссылочного веса.
+                </li>
+                <li>
+                  Формируем понятные человеку адреса страниц — это улучшает восприятие ссылки и ранжирование.
+                </li>
+                <li>Указываем канонические адреса через Canonical.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="keys">
+          <h2>Кейсы и проекты</h2>
+          <div class="keys__headling">
+            <div class="global__subtitle">Помогаем бизнесам решать задачи максимально эффективно </div>
+            <a href="#" class="keys__btn global__btn">
+              Смотреть все кейсы
+            </a>
+          </div>
+          <div class="keys__body">
+
+            <div class="keys__arrow keys__arrow-left--k">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M11.8367 3.08675L5.58672 9.33675C5.49932 9.42385 5.42997 9.52734 5.38266 9.6413C5.33534 9.75525 5.31098 9.87743 5.31098 10.0008C5.31098 10.1242 5.33534 10.2464 5.38266 10.3603C5.42997 10.4743 5.49932 10.5778 5.58672 10.6649L11.8367 16.9149C12.0128 17.091 12.2517 17.1899 12.5008 17.1899C12.7499 17.1899 12.9887 17.091 13.1648 16.9149C13.341 16.7388 13.4399 16.4999 13.4399 16.2508C13.4399 16.0017 13.341 15.7629 13.1648 15.5868L7.57813 10L13.1656 4.41332C13.3417 4.2372 13.4407 3.99833 13.4407 3.74925C13.4407 3.50018 13.3417 3.26131 13.1656 3.08519C12.9895 2.90907 12.7506 2.81013 12.5016 2.81013C12.2525 2.81013 12.0136 2.90907 11.8375 3.08519L11.8367 3.08675Z"
+                  fill="#666666" />
+              </svg>
+            </div>
+
+            <div class="keys__slider-box">
+              <div class="keys__slider swiper-keys">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide keys__slider-item">
+                    <div class="keys__slider-img">
+                    </div>
+                    <div class="keys__slider-btn">Автоматизация</div>
+                    <div class="keys__slider-tittle">
+                      Автоматизация процессов для строительной компании
+                    </div>
+                    <div class="keys__slider-subtittle">Ускорили выполнение задач строительной компании на 20%.</div>
+                    <a href="#" class="keys__slider-link">
+                      <span>Читать кейс</span>
+                      <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M6.12247 2.31494L10.81 7.00244C10.8755 7.06777 10.9275 7.14539 10.963 7.23085C10.9985 7.31632 11.0168 7.40795 11.0168 7.50049C11.0168 7.59303 10.9985 7.68466 10.963 7.77013C10.9275 7.85559 10.8755 7.93321 10.81 7.99854L6.12247 12.686C5.99038 12.8181 5.81123 12.8923 5.62443 12.8923C5.43762 12.8923 5.25847 12.8181 5.12638 12.686C4.99429 12.5539 4.92008 12.3748 4.92008 12.188C4.92008 12.0012 4.99429 11.822 5.12638 11.6899L9.31642 7.4999L5.12579 3.30986C4.9937 3.17778 4.91949 2.99862 4.91949 2.81182C4.91949 2.62501 4.9937 2.44586 5.12579 2.31377C5.25788 2.18168 5.43704 2.10747 5.62384 2.10747C5.81064 2.10747 5.9898 2.18168 6.12189 2.31377L6.12247 2.31494Z"
+                          fill="white" />
+                      </svg>
+                    </a>
+                  </div>
+                  <div class="swiper-slide keys__slider-item">
+                    <div class="keys__slider-img">
+                    </div>
+                    <div class="keys__slider-btn">Корпоративные порталы</div>
+                    <div class="keys__slider-tittle">
+                      Стройхолдинг
+                    </div>
+                    <div class="keys__slider-subtittle">Ускорили выполнение задач строительной компании на 20%.</div>
+                    <a href="#" class="keys__slider-link">
+                      <span>Читать кейс</span>
+                      <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M6.12247 2.31494L10.81 7.00244C10.8755 7.06777 10.9275 7.14539 10.963 7.23085C10.9985 7.31632 11.0168 7.40795 11.0168 7.50049C11.0168 7.59303 10.9985 7.68466 10.963 7.77013C10.9275 7.85559 10.8755 7.93321 10.81 7.99854L6.12247 12.686C5.99038 12.8181 5.81123 12.8923 5.62443 12.8923C5.43762 12.8923 5.25847 12.8181 5.12638 12.686C4.99429 12.5539 4.92008 12.3748 4.92008 12.188C4.92008 12.0012 4.99429 11.822 5.12638 11.6899L9.31642 7.4999L5.12579 3.30986C4.9937 3.17778 4.91949 2.99862 4.91949 2.81182C4.91949 2.62501 4.9937 2.44586 5.12579 2.31377C5.25788 2.18168 5.43704 2.10747 5.62384 2.10747C5.81064 2.10747 5.9898 2.18168 6.12189 2.31377L6.12247 2.31494Z"
+                          fill="white" />
+                      </svg>
+                    </a>
+                  </div>
+                  <div class="swiper-slide keys__slider-item">
+                    <div class="keys__slider-img">
+                    </div>
+                    <div class="keys__slider-btn">Автоматизация</div>
+                    <div class="keys__slider-tittle">
+                      Автоматизация процессов для строительной компании
+                    </div>
+                    <div class="keys__slider-subtittle">Ускорили выполнение задач строительной компании на 20%.</div>
+                    <a href="#" class="keys__slider-link">
+                      <span>Читать кейс</span>
+                      <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M6.12247 2.31494L10.81 7.00244C10.8755 7.06777 10.9275 7.14539 10.963 7.23085C10.9985 7.31632 11.0168 7.40795 11.0168 7.50049C11.0168 7.59303 10.9985 7.68466 10.963 7.77013C10.9275 7.85559 10.8755 7.93321 10.81 7.99854L6.12247 12.686C5.99038 12.8181 5.81123 12.8923 5.62443 12.8923C5.43762 12.8923 5.25847 12.8181 5.12638 12.686C4.99429 12.5539 4.92008 12.3748 4.92008 12.188C4.92008 12.0012 4.99429 11.822 5.12638 11.6899L9.31642 7.4999L5.12579 3.30986C4.9937 3.17778 4.91949 2.99862 4.91949 2.81182C4.91949 2.62501 4.9937 2.44586 5.12579 2.31377C5.25788 2.18168 5.43704 2.10747 5.62384 2.10747C5.81064 2.10747 5.9898 2.18168 6.12189 2.31377L6.12247 2.31494Z"
+                          fill="white" />
+                      </svg>
+                    </a>
+                  </div>
+                  <div class="swiper-slide keys__slider-item">
+                    <div class="keys__slider-img">
+                    </div>
+                    <div class="keys__slider-btn">Корпоративные порталы</div>
+                    <div class="keys__slider-tittle">
+                      Стройхолдинг
+                    </div>
+                    <div class="keys__slider-subtittle">Ускорили выполнение задач строительной компании на 20%.</div>
+                    <a href="#" class="keys__slider-link">
+                      <span>Читать кейс</span>
+                      <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M6.12247 2.31494L10.81 7.00244C10.8755 7.06777 10.9275 7.14539 10.963 7.23085C10.9985 7.31632 11.0168 7.40795 11.0168 7.50049C11.0168 7.59303 10.9985 7.68466 10.963 7.77013C10.9275 7.85559 10.8755 7.93321 10.81 7.99854L6.12247 12.686C5.99038 12.8181 5.81123 12.8923 5.62443 12.8923C5.43762 12.8923 5.25847 12.8181 5.12638 12.686C4.99429 12.5539 4.92008 12.3748 4.92008 12.188C4.92008 12.0012 4.99429 11.822 5.12638 11.6899L9.31642 7.4999L5.12579 3.30986C4.9937 3.17778 4.91949 2.99862 4.91949 2.81182C4.91949 2.62501 4.9937 2.44586 5.12579 2.31377C5.25788 2.18168 5.43704 2.10747 5.62384 2.10747C5.81064 2.10747 5.9898 2.18168 6.12189 2.31377L6.12247 2.31494Z"
+                          fill="white" />
+                      </svg>
+                    </a>
+                  </div>
+                  <div class="swiper-slide keys__slider-item">
+                    <div class="keys__slider-img">
+                    </div>
+                    <div class="keys__slider-btn">Автоматизация</div>
+                    <div class="keys__slider-tittle">
+                      Автоматизация процессов для строительной компании
+                    </div>
+                    <div class="keys__slider-subtittle">Ускорили выполнение задач строительной компании на 20%.</div>
+                    <a href="#" class="keys__slider-link">
+                      <span>Читать кейс</span>
+                      <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M6.12247 2.31494L10.81 7.00244C10.8755 7.06777 10.9275 7.14539 10.963 7.23085C10.9985 7.31632 11.0168 7.40795 11.0168 7.50049C11.0168 7.59303 10.9985 7.68466 10.963 7.77013C10.9275 7.85559 10.8755 7.93321 10.81 7.99854L6.12247 12.686C5.99038 12.8181 5.81123 12.8923 5.62443 12.8923C5.43762 12.8923 5.25847 12.8181 5.12638 12.686C4.99429 12.5539 4.92008 12.3748 4.92008 12.188C4.92008 12.0012 4.99429 11.822 5.12638 11.6899L9.31642 7.4999L5.12579 3.30986C4.9937 3.17778 4.91949 2.99862 4.91949 2.81182C4.91949 2.62501 4.9937 2.44586 5.12579 2.31377C5.25788 2.18168 5.43704 2.10747 5.62384 2.10747C5.81064 2.10747 5.9898 2.18168 6.12189 2.31377L6.12247 2.31494Z"
+                          fill="white" />
+                      </svg>
+                    </a>
+                  </div>
+                  <div class="swiper-slide keys__slider-item">
+                    <div class="keys__slider-img">
+                    </div>
+                    <div class="keys__slider-btn">Корпоративные порталы</div>
+                    <div class="keys__slider-tittle">
+                      Стройхолдинг
+                    </div>
+                    <div class="keys__slider-subtittle">Ускорили выполнение задач строительной компании на 20%.</div>
+                    <div class="keys__slider-link">
+                      <span>Читать кейс</span>
+                      <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M6.12247 2.31494L10.81 7.00244C10.8755 7.06777 10.9275 7.14539 10.963 7.23085C10.9985 7.31632 11.0168 7.40795 11.0168 7.50049C11.0168 7.59303 10.9985 7.68466 10.963 7.77013C10.9275 7.85559 10.8755 7.93321 10.81 7.99854L6.12247 12.686C5.99038 12.8181 5.81123 12.8923 5.62443 12.8923C5.43762 12.8923 5.25847 12.8181 5.12638 12.686C4.99429 12.5539 4.92008 12.3748 4.92008 12.188C4.92008 12.0012 4.99429 11.822 5.12638 11.6899L9.31642 7.4999L5.12579 3.30986C4.9937 3.17778 4.91949 2.99862 4.91949 2.81182C4.91949 2.62501 4.9937 2.44586 5.12579 2.31377C5.25788 2.18168 5.43704 2.10747 5.62384 2.10747C5.81064 2.10747 5.9898 2.18168 6.12189 2.31377L6.12247 2.31494Z"
+                          fill="white" />
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="keys__arrow keys__arrow-right--k">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M8.1633 3.08675L14.4133 9.33675C14.5007 9.42385 14.57 9.52734 14.6174 9.6413C14.6647 9.75525 14.689 9.87743 14.689 10.0008C14.689 10.1242 14.6647 10.2464 14.6174 10.3603C14.57 10.4743 14.5007 10.5778 14.4133 10.6649L8.1633 16.9149C7.98718 17.091 7.74831 17.1899 7.49923 17.1899C7.25016 17.1899 7.01129 17.091 6.83517 16.9149C6.65905 16.7388 6.56011 16.4999 6.56011 16.2508C6.56011 16.0017 6.65905 15.7629 6.83517 15.5868L12.4219 10L6.83439 4.41332C6.65827 4.2372 6.55933 3.99833 6.55933 3.74925C6.55933 3.50018 6.65827 3.26131 6.83439 3.08519C7.01051 2.90907 7.24938 2.81013 7.49845 2.81013C7.74752 2.81013 7.9864 2.90907 8.16252 3.08519L8.1633 3.08675Z"
+                  fill="#666" />
+              </svg>
+            </div>
+          </div>
+          <div class="swiper-pagination swiper-pagination-keys"></div>
+        </section>
+
+        <section class="faq">
+          <h2>Часто задаваемые вопросы</h2>
+          <div class="keys__headling">
+            <div class="global__subtitle">Собрали ответы на самые частые вопросы наших клиентов</div>
+            <a href="#" class="faq__btn global__btn-line">
+              <span>Читать все ответы на вопросы</span>
+              <svg width="25" height="15" viewBox="0 0 25 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M24.7071 8.07112C25.0976 7.6806 25.0976 7.04743 24.7071 6.65691L18.3431 0.292946C17.9526 -0.0975785 17.3195 -0.0975785 16.9289 0.292946C16.5384 0.68347 16.5384 1.31664 16.9289 1.70716L22.5858 7.36401L16.9289 13.0209C16.5384 13.4114 16.5384 14.0446 16.9289 14.4351C17.3195 14.8256 17.9526 14.8256 18.3431 14.4351L24.7071 8.07112ZM0 7.36401V8.36401H24V7.36401V6.36401H0V7.36401Z"
+                  fill="#1E1E1E" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="faq-accordion">
+            <div class="faq-accordion__item">
+              <div class="faq-accordion__item-head">
+                Чем SEO-сайт отличается от обычного?
+              </div>
+              <div class="faq-accordion__item-body">
+                <p>
+                  SEO-сайт изначально проектируется с учётом требований поисковых систем: чистый код, правильная
+                  иерархия
+                  заголовков, оптимизированные мета-теги и высокая скорость загрузки. В отличие от обычного сайта, где
+                  оптимизацию часто добавляют постфактум, здесь SEO-параметры закладываются уже на этапе
+                  прототипирования.
+                  Это позволяет избежать дорогостоящих доработок после запуска и быстрее выйти в топ поиска. Такой
+                  ресурс
+                  лучше индексируется, получает больше органического трафика и демонстрирует высокую конверсию. Вы
+                  получаете готовый маркетинговый актив.
+                </p>
+              </div>
+            </div>
+            <div class="faq-accordion__item">
+              <div class="faq-accordion__item-head">
+                Нужно ли платить за ссылки?
+              </div>
+              <div class="faq-accordion__item-body">
+                <p>
+                  Обмениваем криптовалюту быстро и безопасно — с прозрачными курсами,
+                  без скрытых комиссий и с полным сопровождением на каждом этапе.
+                  Работаем с любыми объемами и популярными криптовалютами по всему миру.
+                </p>
+              </div>
+            </div>
+            <div class="faq-accordion__item">
+              <div class="faq-accordion__item-head">
+                Что такое SEO-структура?
+              </div>
+              <div class="faq-accordion__item-body">
+                <p>
+                  Обмениваем криптовалюту быстро и безопасно — с прозрачными курсами,
+                  без скрытых комиссий и с полным сопровождением на каждом этапе.
+                  Работаем с любыми объемами и популярными криптовалютами по всему миру.
+                </p>
+              </div>
+            </div>
+            <div class="faq-accordion__item">
+              <div class="faq-accordion__item-head">
+                Сколько стоит создание и продвижение сайта?
+              </div>
+              <div class="faq-accordion__item-body">
+                <p>
+                  Обмениваем криптовалюту быстро и безопасно — с прозрачными курсами,
+                  без скрытых комиссий и с полным сопровождением на каждом этапе.
+                  Работаем с любыми объемами и популярными криптовалютами по всему миру.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="faq__background">
+            <img src="./img/faq.png" alt="img">
+          </div>
+        </section>
+
+        <section class="comercial">
+          <div class="comercial__img">
+            <img src="./img/comercial.png" alt="img">
+          </div>
+
+          <div class="comercial__body">
+            <h2>Получите коммерческое предложение</h2>
+            <div class="global__subtitle">Закажите предварительный SEO-аудит вашей ниши и КП на разработку</div>
+            <form action="#">
+              <div class="comercial__form">
+                <input type="text" placeholder="Ваше имя" name="name" id="name" class="comercial__input" required>
+                <input type="tel" placeholder="+7 (999) 999-00-00" name="tel" id="tel" class="comercial__input" data-tel-input required>
+              </div>
+              <input type="text" placeholder="Ссылка на сайт" name="sayt" id="sayt" class="comercial__input" required>
+              <input type="submit" value="Получить консультацию" class="comercial__submit global__btn">
+              <div class="comercial__box">
+                <div class="comercial__check">
+                  <input type="checkbox" id="checkbox">
+                  <label for="checkbox"></label>
+                </div>
+                <div class="comercial__text">
+                  <p>Нажимая на кнопку «Отправить», вы соглашаетесь с <a href="#">Правилами обработки персональных
+                      данных</a> и <a href="#">Политикой конфиденциальности</a></p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="keys__headling">
+          <div>
+            <h2>Единая платформа — максимум эффективности</h2>
+            <div class="global__subtitle">Забудьте о множестве разрозненных сервисов и приложений.</div>
+          </div>
+          <div class="global__btn">Получить косультацию</div>
+        </div>
+        <div class="footer__img">
+          <img src="./img/footer.png" alt="img">
+        </div>
+        <div class="footer__line"></div>
+        <div class="footer__box">
+          <div class="footer__box-left">
+            <a href="./index.html" class="footer__logo">
+              <img src="./img/logo_footer.png" alt="logo">
+            </a>
+            <div class="footer__left-text">
+              <a href="tel:+74954142808" class="footer__link">+7 (495) 414 28 08</a>
+              <a href="mailto:b24@bitroid.ru" class="footer__link">b24@bitroid.ru</a>
+              <p>428038, Чувашская республика, г. Чебоксары, ул. Мате Залка, д 10, офис 1</p>
+            </div>
+            <div class="footer__network">
+              <a href="#">
+                <img src="./img/vk.svg" alt="vk">
+              </a>
+              <a href="#">
+                <img src="./img/tg.svg" alt="tg">
+              </a>
+              <a href="#">
+                <img src="./img/youtube.svg" alt="youtube">
+              </a>
+            </div>
+          </div>
+          <div class="footer__box-center">
+            <div class="footer__box-item">
+              <a href="#" class="footer__link">Контакты</a>
+              <a href="#" class="footer__link">Контакты</a>
+              <a href="#" class="footer__link">Контакты</a>
+              <a href="#" class="footer__link">Контакты</a>
+              <a href="#" class="footer__link">Вопрос-ответ</a>
+              <a href="#" class="footer__link">Контакты</a>
+              <a href="#" class="footer__link">Контакты</a>
+            </div>
+            <div class="footer__box-item">
+              <a href="#" class="footer__link">Внедрение CRM</a>
+              <a href="#" class="footer__link">Внедрение CRM</a>
+              <a href="#" class="footer__link">Внедрение CRM</a>
+              <a href="#" class="footer__link">Внедрение CRM</a>
+              <a href="#" class="footer__link">Решения для государственных организаций</a>
+              <a href="#" class="footer__link">Внедрение CRM</a>
+              <a href="#" class="footer__link">Внедрение CRM</a>
+            </div>
+            <div class="footer__box-item">
+              <div class="footer__box-top">
+                <a href="#" class="footer__link">Внедрение CRM</a>
+                <a href="#" class="footer__link">Внедрение CRM</a>
+              </div>
+              <div class="footer__box-bottom">
+                <a href="#" class="footer__link">Для партнеров</a>
+                <a href="#" class="footer__link">Вакансии</a>
+              </div>
+            </div>
+          </div>
+          <div class="footer__box-right">
+            <a href="#" class="footer__link">ОКВЭД</a>
+            <a href="#" class="footer__link">дополнительная инфа как в реестре</a>
+          </div>
+        </div>
+        <div class="footer__line-bottom"></div>
+        <div class="footer__bottom">
+          <div class="footer__bottom-item">
+            2026©Bitroid<br>
+            Все права защищены
+          </div>
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Пользовательское соглашение</a>
+        </div>
+      </div>
+    </footer>
+    <div class="spot__top">
+      <img src="./img/bg.png" alt="spot">
+    </div>
+    <div class="spot__middle">
+      <img src="./img/bg_middle.png" alt="spot">
+    </div>
+    <div class="spot__middle2">
+      <img src="./img/bg_middle2.png" alt="spot">
+    </div>
+    <div class="spot__footer">
+      <img src="./img/bottom.png" alt="spot">
+    </div>
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+
+</body>
+
+</html>
